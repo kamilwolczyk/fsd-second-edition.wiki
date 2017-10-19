@@ -1,5 +1,5 @@
 # Wynik zadań
-Nr | Osoba | Cs.Ex1 | Cs.Ex2 | Cs.Ex3 | Cs.Ex4 | C.Ex1 | C.Ex2 | C.Ex3 | Ng.Ex1 
+Nr | Osoba | Cs1 | Cs2 | Cs3 | Cs4 | C1 | C2 | C3 | Ng1 
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
 1 | Jacek B. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 
 2 | Bartosz G. | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 
