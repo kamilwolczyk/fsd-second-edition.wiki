@@ -19,4 +19,4 @@ Weekend | Termin | Sala | Szczegóły
 8 | 27-28.01.2018 | 5 piętro sala nr 2| [Idź](https://github.com/kamilwolczyk/fsd-second-edition/wiki/Weekend-8)
 
 
- [Postęp zadań domowych](https://github.com/kamilwolczyk/fsd-second-edition/wiki/Weekend-1)
+ [Postęp zadań domowych](https://github.com/kamilwolczyk/fsd-second-edition/wiki/Zadania-domowe)
