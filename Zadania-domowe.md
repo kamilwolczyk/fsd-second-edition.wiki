@@ -1,3 +1,5 @@
+![cs-ex1-introduction](https://github.com/kamilwolczyk/fsd-second-edition/blob/develop/docs/images/homework.PNG)
+
 # Wynik zadań
 Nr | Osoba | Cs1 | Cs2 | Cs3 | Cs4 | C1 | C2 | C3 | Ng1 
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
