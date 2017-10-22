@@ -67,3 +67,24 @@ Oba zadania wykonujemy w branchu feature/fsd-{nazwisko}-{imie}-cs2-3 i tworzymy 
 [What is Scrum](https://www.scrumalliance.org/why-scrum)
 
 [SOLID for C# developers](https://www.codeproject.com/Articles/703634/SOLID-architecture-principles-using-simple-Csharp)
+
+## Zadanie dodatkowe
+Napisać program dla biblioteki umożliwiający wypożyczanie książek. Wymogu:
+- obiekt książka powinien zawierać tytuł, typ i liczbę stron
+- obiekt biblioteka jest zamykany i otwierany. W zależności od jego stanu książki mogą być zwracane i wypożczyne
+- w systemie zdefiniowane są 2 rol: klienta który wypożycza i zwraca książki oraz pracownika, który otwiera i zamyka bibliotekę
+
+`
+public class BooksSource
+    {
+        public List<Book> GetBooks()
+        {
+            return new List<Book>
+            {
+                new Book("Stary człowiek i morze", 420, BookType.Comedy),
+                new Book("The Ring", 370, BookType.Horror),
+                new Book("O psie który jeździł koleją", 256, BookType.Comedy),
+            };
+        }
+    }
+`
