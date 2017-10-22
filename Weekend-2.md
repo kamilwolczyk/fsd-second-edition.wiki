@@ -74,8 +74,32 @@ Napisać program dla biblioteki umożliwiający wypożyczanie książek. Wymogu:
 - obiekt biblioteka jest zamykany i otwierany. W zależności od jego stanu książki mogą być zwracane i wypożczyne
 - w systemie zdefiniowane są 2 rol: klienta który wypożycza i zwraca książki oraz pracownika, który otwiera i zamyka bibliotekę
 
-`
-public class BooksSource
+
+```c#
+
+    public class Book
+    {
+        public string Title { get; set; }
+
+        public int PageCount { get; set; }
+
+        public BookType Type { get; set; }
+
+        public Book(string title, int pageCount, BookType type)
+        {
+            Title = title;
+            PageCount = pageCount;
+            Type = type;
+        }
+    }
+
+    public enum BookType
+    {
+        Horror,
+        Comedy
+    }
+
+    public class BooksSource
     {
         public List<Book> GetBooks()
         {
@@ -87,4 +111,4 @@ public class BooksSource
             };
         }
     }
-`
+```
