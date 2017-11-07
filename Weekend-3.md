@@ -41,7 +41,7 @@
 
 ---
 ## Praca domowa
-### Fsd.{Name}.Ex4
+### Fsd.{Name}.Cs.Ex4
 
 > Stworzyć aplikację webową dostępną poprzez przeglądarkę, która udostępnia listę produktów. Dla stworzonej w pamięci, przykładowej listy 20 produktów zaiwerających 5 parametrów: producent, model, cena, data produkcji i typ wyświetlić następujące informacje w podanych adresach protokołu www:
 >  - (http get) domain.com/ - wyświetlenie tekstu powitalnego i informacji ile mamy produktów
