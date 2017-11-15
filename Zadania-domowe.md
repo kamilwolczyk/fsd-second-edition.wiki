@@ -12,7 +12,7 @@ Nr | Osoba | Cs1 | Cs2 | Cs3 | Cs4 | C1 | C2 | C3 | Ng1
 7 | Arkadiusz P. | ✔ | ✔ | ✔ | 0 | 0 | 0 | 0 | 0 
 8 | Michał P. | ✔ | ✎ | ✎ | 0 | 0 | 0 | 0 | 0 
 9 | Maciej Sz. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 
-10 | Kamil T. | ✔ | ✔ | ✎ | 0 | 0 | 0 | 0 | 0 
+10 | Kamil T. | ✔ | ✔ | ✔ | 0 | 0 | 0 | 0 | 0 
 
 Legenda
 * 0 - brak
