@@ -8,7 +8,7 @@ Nr | Osoba | Cs1 | Cs2 | Cs3 | Cs4 | C1 | C2 | C3 | Ng1
 3 | Maciej G. | ✔ | ✎x2 | ✔ | 0 | ✔ | 0 | 0 | 0 
 4 | Damian J. | ✔ | 0 | ✎ | 0 | ✔ | 0 | 0 | 0 
 5 | Artur Mazela | ✔ | ✔ | ✔ | 0 | ✔ | 0 | 0 | 0 
-6 | Sebastian N. | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | 0 
+6 | Sebastian N. | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ 
 7 | Arkadiusz P. | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ 
 8 | Michał P. | ✔ | ✎ | ✔ | ✔ | ✎ | ✔ | ✔ | 0 
 9 | Kamil T. | ✔ | ✔ | ✔ | ✔ | ✔ | ✎ | ✔ | ✎ 
